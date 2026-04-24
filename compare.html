@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neura Reference Compare</title>
+    <link rel="stylesheet" href="compare.css" />
+  </head>
+  <body>
+    <header class="compare-header">
+      <div>
+        <strong>Neura Landing Page</strong>
+        <span>Reference image + working HTML/CSS preview</span>
+      </div>
+      <a href="index.html" target="_blank" rel="noreferrer">Open page</a>
+    </header>
+
+    <main class="compare-shell">
+      <section class="compare-pane">
+        <div class="pane-title">
+          <span>Reference</span>
+          <code>reference.png</code>
+        </div>
+        <div class="reference-frame">
+          <object data="reference.png" type="image/png" aria-label="Reference screenshot">
+            <div class="missing-reference">
+              <b>reference.png topilmadi</b>
+              <p>
+                Screenshot rasmni shu papkaga <code>reference.png</code> nomi
+                bilan saqlang. Keyin bu sahifani qayta ochsangiz rasm chap
+                tomonda chiqadi.
+              </p>
+            </div>
+          </object>
+        </div>
+      </section>
+
+      <section class="compare-pane">
+        <div class="pane-title">
+          <span>Live code</span>
+          <code>index.html</code>
+        </div>
+        <iframe class="live-frame" src="index.html" title="Working landing page"></iframe>
+      </section>
+    </main>
+  </body>
+</html>
